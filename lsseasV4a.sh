@@ -13,7 +13,6 @@
 # This script must be run on a Virtual I/O Server only.
 # You have to be root to run the script.
 
-
 echo "Execution date:"
 date
 
