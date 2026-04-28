@@ -2,7 +2,7 @@
 # Program name: lsseas
 # Purpose: display details and informations about Shared Ethernet Adapters 
 # Disclaimer: This programm is provided "as is". please contact me if you found bugs. Use it at you own risks
-# Last update:  Apr 13, 2026
+# Last update:  Apr 28, 2026
 # Version: 4.0a
 # License :
 
