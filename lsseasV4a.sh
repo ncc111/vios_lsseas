@@ -17,7 +17,7 @@ echo "Execution date:"
 date
 
 echo "VIOS hostname:"
-hostname
+uname -fuML
 # Function f_sort_a_numbered_line 
 echo "Firmware level: "
 #lsmcode -A 
